@@ -1,0 +1,6 @@
+Entry verified by running: python3 main.py (twice, identical output)
+Slug: u-mfnakmal-the-comment-above-the-code-35e38026
+Limit: 1-200 characters, single line
+Length: 118 characters
+
+// DO NOT TOUCH: this function works for reasons nobody remembers, and the last person who understood it left in 2019.
